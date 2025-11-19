@@ -1,0 +1,45 @@
+/* Layout fix for sidebar + navbar */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* (then keep your custom CSS below) */
+.page-content {
+  margin-left: 220px; /* sidebar width */
+  margin-top: 56px;  /* navbar height */
+  padding: 20px;
+}
+
+
+html {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.15);
+  border-radius: 6px;
+}
+
+@layer components {
+  .sidebar-fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 16rem;
+    height: 100vh;
+    background: white;
+    border-right: 1px solid #e5e7eb;
+    padding: 1rem;
+  }
+
+  .main-content {
+    margin-left: 16rem;
+    background: #f8f9ff;
+    min-height: 100vh;
+    padding: 2rem;
+  }
+}

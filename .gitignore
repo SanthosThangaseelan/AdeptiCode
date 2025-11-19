@@ -1,0 +1,44 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+*.pth
+*.h5
+
+# Machine Learning
+ml_service/venv/
+ml_service/__pycache__/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# React
+new-frontend/node_modules/
+new-frontend/.env
+new-frontend/dist/
+new-frontend/build/
+
+# Env files
+.env
+*.env
+.env.local
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
